@@ -75,13 +75,15 @@ python -m test.analyze_pid_vs_test
 ## Citation
 If you found it helpful to you, please consider citing:
 ```bash
-@misc{zou2025efficienttrack,
-      title={High-Precision and High-Efficiency Trajectory Tracking for Excavators Based on Closed-Loop Dynamics}, 
-      author={Ziqing Zou and Cong Wang and Yue Hu and Xiao Liu and Bowen Xu and Rong Xiong and Changjie Fan and Yingfeng Chen and Yue Wang},
-      year={2025},
-      eprint={2509.17387},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2509.17387}, 
-}
+@INPROCEEDINGS{11246021,
+  author={Zou, Ziqing and Wang, Cong and Hu, Yue and Liu, Xiao and Xu, Bowen and Xiong, Rong and Fan, Changjie and Chen, Yingfeng and Wang, Yue},
+  booktitle={2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}, 
+  title={High-Precision and High-Efficiency Trajectory Tracking for Excavators Based on Closed-Loop Dynamics}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={5617-5624},
+  keywords={Continuing education;Training;Trajectory tracking;Source coding;Soil;Excavation;Robustness;Trajectory;Nonlinear dynamical systems;Testing},
+  doi={10.1109/IROS60139.2025.11246021}
+  }
 ```
